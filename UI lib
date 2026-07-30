@@ -1100,7 +1100,7 @@ function library:Init(key)
 
         local function UpdatePageSize()
             local correction = pageLayout.AbsoluteContentSize
-            page.CanvasSize = UDim2.new(0, correction.X+13, 0, correction.Y+50)
+            page.CanvasSize = UDim2.new(0, correction.X+13, 0, correction.Y+300)
         end
 
         page.ChildAdded:Connect(UpdatePageSize)
